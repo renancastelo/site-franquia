@@ -1,4 +1,3 @@
+# Site em revisão: as páginas usam a meta tag noindex para não aparecer em buscadores.
 User-agent: *
 Allow: /
-
-Sitemap: https://franquia.castelodossonhosbuffet.com.br/sitemap.xml
