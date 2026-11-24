@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://franquia.castelodossonhosbuffet.com.br/sitemap.xml
