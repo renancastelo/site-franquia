@@ -974,15 +974,17 @@ section{position:relative}
   });
 
   // balões (poucos, nas laterais, longe do texto)
-  const cores = ['var(--amarelo)','var(--rosa-claro)','var(--azul-claro)'];
+  // cor do balão sempre contrasta com o fundo da seção (nunca azul no azul nem rosa no rosa)
+  const coresPorFundo = { azul: ['var(--amarelo)','var(--rosa-claro)'], rosa: ['var(--amarelo)','var(--azul-claro)'] };
   document.querySelectorAll('[data-baloes]').forEach(sec => {
+    const cores = coresPorFundo[sec.classList.contains('bloco--rosa') ? 'rosa' : 'azul'];
     const box = document.createElement('div'); box.className = 'baloes'; box.setAttribute('aria-hidden','true');
     const n = innerWidth < 640 ? 1 : +sec.dataset.baloes;
     for (let i = 0; i < n; i++) {
       const b = document.createElement('span'); b.className = 'balao';
       const lado = i % 2 ? 80 + Math.random() * 14 : 2 + Math.random() * 14;
       const w = innerWidth < 640 ? 28 : 36 + Math.random() * 16;
-      b.style.cssText = 'left:' + lado + '%;--w:' + w + 'px;--t:' + (18 + Math.random() * 8) + 's;--d:' + (-Math.random() * 18) + 's;--cor:' + cores[i % 3];
+      b.style.cssText = 'left:' + lado + '%;--w:' + w + 'px;--t:' + (18 + Math.random() * 8) + 's;--d:' + (-Math.random() * 18) + 's;--cor:' + cores[i % cores.length];
       box.appendChild(b);
     }
     sec.insertBefore(box, sec.firstChild);
