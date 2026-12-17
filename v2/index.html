@@ -554,6 +554,24 @@ section{position:relative}
   .rodape__base{justify-content:center;text-align:center}
   .nuvem{height:56px;background-size:260px 46px,340px 56px}
 }
+
+/* ---------- canal do YouTube: Mimi e Belinha ---------- */
+.yt{background:linear-gradient(180deg,#fff,var(--rosa-bg) 55%,#fff)}
+.yt-grade{display:grid;grid-template-columns:1fr 1.3fr;gap:3.5rem;align-items:center}
+.yt-arte{position:relative;display:block;border-radius:30px;overflow:hidden;border:8px solid #fff;box-shadow:0 34px 70px -34px rgba(0,105,163,.6),0 0 0 2px color-mix(in srgb,var(--rosa) 25%,transparent);transform:rotate(1.2deg);transition:transform .6s var(--ease)}
+.yt-arte:hover{transform:rotate(0) scale(1.02)}
+.yt-arte img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-play{position:absolute;right:20px;bottom:20px;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 14px 30px -10px rgba(208,26,118,.6);animation:ytPulso 2.4s ease-in-out infinite}
+.yt-play svg{width:34px;height:34px;margin-left:5px;fill:var(--rosa)}
+@keyframes ytPulso{0%,100%{box-shadow:0 14px 30px -10px rgba(208,26,118,.6),0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 14px 30px -10px rgba(208,26,118,.6),0 0 0 18px rgba(255,255,255,0)}}
+.yt-selo{position:absolute;left:18px;top:18px;display:inline-flex;align-items:center;gap:.45rem;background:#fff;color:var(--texto-forte);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.5rem .85rem;border-radius:999px;box-shadow:0 8px 20px -10px rgba(0,0,0,.35)}
+.yt-selo i{width:9px;height:9px;border-radius:50%;background:#ff2a2a;box-shadow:0 0 0 4px rgba(255,42,42,.18)}
+.yt-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.3rem 0 1.8rem}
+.yt-tags span{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .95rem;border-radius:999px;font-weight:700;font-size:.88rem;background:#fff;color:var(--texto-forte);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);box-shadow:0 8px 18px -14px var(--c)}
+.yt-tags span::before{content:"";width:12px;height:12px;background:var(--c);-webkit-mask:var(--estrela) center/contain no-repeat;mask:var(--estrela) center/contain no-repeat}
+.btn--yt svg.yt-ic{width:22px;height:22px;transform:none!important}
+@media (max-width:1024px){.yt-grade{grid-template-columns:1fr;gap:2.2rem}.yt-arte{order:-1;transform:none}}
+@media (max-width:640px){.yt-play{width:54px;height:54px;right:12px;bottom:12px}.yt-play svg{width:26px;height:26px}.yt-arte{border-width:5px;border-radius:22px}}
 </style>
 </head>
 <body>
@@ -781,6 +799,26 @@ section{position:relative}
       <div class="cn rv" style="--d:.16s"><strong>Milhares</strong><span>de festas realizadas e famílias atendidas</span></div>
       <div class="cn rv" style="--d:.24s"><strong>4</strong><span>modelos de unidade: Standard, Plus, Master e Prime</span></div>
     </div>
+  </div>
+</section>
+
+<!-- CANAL DO YOUTUBE -->
+<section class="sec yt" id="youtube">
+  <div class="wrap yt-grade">
+    <div class="rv">
+      <span class="orn">Novidade no YouTube</span>
+      <h2 class="tt">Mimi e Belinha agora têm um <span class="rs">canal no YouTube</span></h2>
+      <p class="intro">As estrelinhas do Castelo dos Sonhos ganharam uma animação que ensina às crianças sobre <b>amizade</b>, <b>família</b> e <b>valores cristãos</b>. É a marca presente no dia a dia das famílias, muito além da festa.</p>
+      <div class="yt-tags"><span style="--c:var(--azul)">Amizade</span><span style="--c:var(--rosa)">Família</span><span style="--c:var(--amarelo)">Valores cristãos</span><span style="--c:var(--azul-claro)">Bons amigos</span></div>
+      <div class="acoes">
+        <a href="https://www.youtube.com/results?search_query=As+aventuras+de+Mimi+e+Belinha+Castelo+dos+Sonhos" target="_blank" rel="noopener" class="btn btn--lg btn--yt"><svg class="yt-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.2 12z"/></svg> Assistir no YouTube</a>
+      </div>
+    </div>
+    <a class="yt-arte rv" style="--d:.1s" href="https://www.youtube.com/results?search_query=As+aventuras+de+Mimi+e+Belinha+Castelo+dos+Sonhos" target="_blank" rel="noopener" aria-label="Assistir As aventuras de Mimi e Belinha no YouTube">
+      <img src="../assets/img/mimi-belinha-1400.webp" srcset="../assets/img/mimi-belinha-800.webp 800w, ../assets/img/mimi-belinha-1400.webp 1400w" sizes="(max-width:1024px) 100vw, 680px" alt="As aventuras de Mimi e Belinha: as estrelinhas azul e rosa em frente a uma unidade Castelo dos Sonhos Buffet" width="1400" height="788" loading="lazy">
+      <span class="yt-selo"><i></i>Canal no YouTube</span>
+      <span class="yt-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span>
+    </a>
   </div>
 </section>
 
